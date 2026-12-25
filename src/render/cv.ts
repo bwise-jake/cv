@@ -82,7 +82,7 @@ function header(focus: Focus, recipient: string | null) {
     <div class="identity-row">
       <div class="identity-main">
         <span class="avatar-frame">
-          <img class="avatar" src="${person.photo}" alt="${escapeHtml(person.name)}" width="80" height="80">
+          ${themed(person.photo, person.photoByTheme, (src, attrs) => `<img class="avatar"${attrs} src="${src}" alt="${escapeHtml(person.name)}" width="80" height="80">`)}
         </span>
         <div>
           <p class="kicker">${kicker(headline)}</p>

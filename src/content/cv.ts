@@ -78,6 +78,8 @@ export interface SkillGroup {
 export const person = {
   name: 'Jake Thornton-Bowen',
   photo: 'assets/profile.jpg',
+  /** A retouched portrait (lightened, new backdrop) for a company's theme, shown instead of `photo`. */
+  photoByTheme: { google: 'assets/profile-google.jpg' } as Partial<Record<ThemeId, string>>,
   location: 'Sydney, NSW, Australia',
   email: 'jakethorntonbowen@gmail.com',
   linkedin: 'linkedin.com/in/jaketb',
