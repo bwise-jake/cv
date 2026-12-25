@@ -117,20 +117,20 @@ export const headlines: Record<Focus, Headline> = {
   balanced: {
     kicker: '10+ yrs · Ex-Intuit · 60+ experiments · $5.5m+ incremental LTV',
     role: 'Frontend Growth Engineer',
-    roleByTheme: { anduril: 'Senior Software Engineering Manager', mitti: 'Growth Technology Leader', anthropic: 'Applied AI · Growth Engineer', uber: 'Growth Strategy & Experimentation Lead' },
-    kickerByTheme: { mitti: '10+ yrs in marketing technology · 60+ experiments · $5.5m+ incremental LTV', uber: '$5.5m+ incremental LTV · 60+ experiments · 9+ APAC markets' },
+    roleByTheme: { anduril: 'Senior Software Engineering Manager', mitti: 'Growth Technology Leader', anthropic: 'Applied AI · Growth Engineer', uber: 'Growth Strategy & Experimentation Lead', google: 'Marketing Technology & Measurement Lead' },
+    kickerByTheme: { mitti: '10+ yrs in marketing technology · 60+ experiments · $5.5m+ incremental LTV', uber: '$5.5m+ incremental LTV · 60+ experiments · 9+ APAC markets', google: '10+ yrs · Ex-Intuit (SaaS) & agency · $5.5m+ incremental LTV' },
   },
   growth: {
     kicker: '$5.5m+ incremental LTV · 60+ experiments · Ex-Intuit',
     role: 'Senior Growth Engineer',
-    roleByTheme: { anduril: 'Senior Software Engineering Manager', mitti: 'Growth Technology Leader', anthropic: 'Applied AI · Growth Engineer', uber: 'Growth Strategy & Experimentation Lead' },
-    kickerByTheme: { mitti: '10+ yrs in marketing technology · 60+ experiments · $5.5m+ incremental LTV', uber: '$5.5m+ incremental LTV · 60+ experiments · 9+ APAC markets' },
+    roleByTheme: { anduril: 'Senior Software Engineering Manager', mitti: 'Growth Technology Leader', anthropic: 'Applied AI · Growth Engineer', uber: 'Growth Strategy & Experimentation Lead', google: 'Marketing Technology & Measurement Lead' },
+    kickerByTheme: { mitti: '10+ yrs in marketing technology · 60+ experiments · $5.5m+ incremental LTV', uber: '$5.5m+ incremental LTV · 60+ experiments · 9+ APAC markets', google: '10+ yrs · Ex-Intuit (SaaS) & agency · $5.5m+ incremental LTV' },
   },
   engineering: {
     kicker: '10+ Years’ Experience · React & TypeScript · Design Systems',
-    kickerByTheme: { anduril: '10+ Years’ Experience · React & TypeScript · Systems Design', mitti: '10+ yrs in marketing technology · 60+ experiments · $5.5m+ incremental LTV', uber: '$5.5m+ incremental LTV · 60+ experiments · 9+ APAC markets' },
+    kickerByTheme: { anduril: '10+ Years’ Experience · React & TypeScript · Systems Design', mitti: '10+ yrs in marketing technology · 60+ experiments · $5.5m+ incremental LTV', uber: '$5.5m+ incremental LTV · 60+ experiments · 9+ APAC markets', google: '10+ yrs · Ex-Intuit (SaaS) & agency · $5.5m+ incremental LTV' },
     role: 'Senior Frontend Engineer',
-    roleByTheme: { atlassian: 'Senior Frontend Software Engineer', anduril: 'Senior Software Engineering Manager', mitti: 'Growth Technology Leader', anthropic: 'Applied AI · Growth Engineer', uber: 'Growth Strategy & Experimentation Lead' },
+    roleByTheme: { atlassian: 'Senior Frontend Software Engineer', anduril: 'Senior Software Engineering Manager', mitti: 'Growth Technology Leader', anthropic: 'Applied AI · Growth Engineer', uber: 'Growth Strategy & Experimentation Lead', google: 'Marketing Technology & Measurement Lead' },
   },
 };
 
@@ -144,39 +144,49 @@ export const summary: SummaryItem[] = [
         'Engineer / marketer who led web growth for QuickBooks and Mailchimp across APAC ([[50m+ visitors p/a|b,g]]). Owned the web funnel, CRO and roadmap, scoping and building [[60+ experiments|b,g]] across multiple channels, measured on sign-ups, SQLs, activation and SKU upsells, driving [[$5.5m+ in incremental LTV|b,g,e]].',
       uber:
         'Growth lead who owned the web funnel, experimentation roadmap and regional launches for QuickBooks and Mailchimp across APAC ([[50m+ visitors p/a|b,g]]). Prioritised opportunities by impact and effort, then took them from hypothesis to rollout: [[60+ experiments|b,g]], measured on sign-ups, activation and SKU upsells, driving [[$5.5m+ in incremental LTV|b,g,e]].',
+      google:
+        'Led web growth for QuickBooks and Mailchimp across APAC ([[50m+ visitors p/a|b,g]]), owning the web funnel, CRO and [[digital measurement|b,g]]. Proved what worked through testing and scaled winners to [[9+ countries|b,g]]: [[60+ experiments|b,g]], driving [[$5.5m+ in incremental LTV|b,g,e]].',
     },
+    labelByTheme: { google: 'Measurement' },
   },
   {
     id: 'engineering',
     label: 'Engineering',
-    labelByTheme: { mitti: 'Technology', uber: 'Hands-on' },
+    labelByTheme: { mitti: 'Technology', uber: 'Hands-on', google: 'Technical' },
     text: 'Senior [[frontend engineer with 10+ years|b,e]] of [[enterprise|e]]/agency experience, shipping [[performant, decoupled, testable code in React|b,e]] on high-traffic and revenue-critical sites with a focus on reliability. Maximises velocity through tailored [[agentic workflows|b,e]] gated by [[automated tests|e]] and [[human-in-the-loop|e]] code reviews.',
     textByTheme: {
       mitti:
         'Hands-on builder who has shipped [[performant, testable React|b,e]] on high-traffic, revenue-critical sites at Intuit and an agency. Uses AI daily and builds [[AI-powered workflows that ship|b,g]], gated by [[automated tests|e]] and [[human-in-the-loop|e]] review, to scale a team\'s output.',
       uber:
         'Configures and ships the work directly: experiments, [[analytics instrumentation|b,g]], lifecycle automation and the web front end. Uses AI daily, building [[AI-powered workflows|b,g]] that speed up analysis and delivery, gated by automated tests and human review.',
+      google:
+        'Hands-on with the tech behind a solution: [[analytics instrumentation and event tracking|b,g]], CDP-based personalisation, GraphQL and REST APIs, SQL and [[React|e]]. Uses AI daily, building [[AI-powered workflows|b,g]] gated by automated tests and human review.',
     },
   },
   {
     id: 'founder',
     label: 'Founder',
+    labelByTheme: { google: 'Consulting' },
     text: 'Currently user-testing **finguide**, a [[full-stack open-banking|e]] personal-finance [web application](https://finguide-storybook.vercel.app/?path=%2Fstory%2Fmarketing-showcase--hero-guide).\nRuns **fuelr**, a web consultancy supporting SMBs with self-service marketing stacks for [[25 small businesses|b,g]].',
     textByTheme: {
       mitti:
         'Runs **fuelr**, a consultancy setting up low-maintenance marketing stacks for [[25 small businesses|b,g]].\nCurrently user-testing **finguide**, a [[full-stack open-banking|e]] personal-finance [web app](https://finguide-storybook.vercel.app/?path=%2Fstory%2Fmarketing-showcase--hero-guide) with an AI assistant.',
+      google:
+        'Runs **fuelr**, a services business setting up low-maintenance marketing stacks for [[25 small businesses|b,g]], and led agency delivery at VML for [[McDonald\'s, Hyundai and Nivea|b,g]].\nCurrently user-testing **finguide**, a [[full-stack open-banking|e]] personal-finance [web app](https://finguide-storybook.vercel.app/?path=%2Fstory%2Fmarketing-showcase--hero-guide).',
     },
   },
   {
     id: 'customer',
     label: 'Customer-focused',
-    labelByTheme: { mitti: 'Customer', uber: 'Customer' },
+    labelByTheme: { mitti: 'Customer', uber: 'Customer', google: 'Partnerships' },
     text: 'Shapes UI from [[user evidence|b,g,e]]: uses analytics and session recordings to pinpoint and remove user friction. Translates sales and support feedback into tailored full-funnel personalised omni-channel experiences, resulting in compounding improvements measured by behavioural signals, heuristic tracking and automated experience metrics.',
     textByTheme: {
       mitti:
         'Uses analytics, session recordings, and sales and support feedback to find funnel leaks, then combines that evidence with [[martech and customer data|b,g]] to build personalised full-funnel journeys, measured by behavioural signals and automated experience metrics.',
       uber:
         'Finds where customers drop off using analytics, session recordings and support feedback, then segments and personalises their journeys with [[customer data (Segment, Salesforce)|b,g]] and lifecycle campaigns, measured by behavioural signals.',
+      google:
+        'Works with agencies, sales, marketing and finance: turns business needs into solutions, [[presents roadmaps to leadership|b,g]] and [[builds team capability|b,g]] through training in analytics, web and CRO.',
     },
   },
 ];
@@ -194,6 +204,8 @@ export const experience: Employer[] = [
         'Growth lead within Intuit\'s marketing organisation, promoted 3× from Senior Web Development Manager to Senior Staff Growth Engineer. Owned the [[web funnel|b,g]], experimentation, CRO and SEO for QuickBooks Australia, then QuickBooks and Mailchimp in 9+ countries across APAC, building a pipeline of [[MQLs and SQLs|b,g]] alongside self-serve sign-ups. [[Mentored senior marketers|b,g]] in digital marketing and sales, training them in analytics, web and CRO.',
       uber:
         'Growth lead within Intuit\'s marketing organisation, promoted 3× from Senior Web Development Manager to Senior Staff Growth Engineer. Owned the [[web funnel|b,g]], experimentation, CRO and SEO for QuickBooks Australia, then QuickBooks and Mailchimp in 9+ countries across APAC, working with Product, Marketing, Finance and Sales partners to turn strategy into launched, measured initiatives. [[Mentored senior marketers|b,g]] in analytics, web and CRO.',
+      google:
+        'Growth lead within Intuit\'s marketing organisation, a SaaS business, promoted 3× from Senior Web Development Manager to Senior Staff Growth Engineer. Owned the web funnel, experimentation, CRO and SEO for QuickBooks Australia, then QuickBooks and Mailchimp in 9+ countries across APAC, working with [[agency partners|b,g]] and Product, Marketing, Finance and Sales teams. [[Trained senior marketers|b,g]] in analytics, web and CRO.',
     },
     long: true,
     jobs: [
@@ -223,6 +235,11 @@ export const experience: Employer[] = [
         bulletsByTheme: {
           mitti: [
             "Led a [[team of 4 engineers|b,g]] plus agency partners and owned the strategy for [[paid performance, CRO and measurement|b,g]] across all digital sales channels. [[Presented roadmaps to Sydney leadership|b,g]] and secured budget through marketing and finance.",
+            "Rebuilt Australia's desktop sign-up flow into the highest-converting of Intuit's international markets, with [[32% of sign-up starts completing|b,g,e]] the flow. Tracked [[SQLs in Salesforce|b,g]] to tie experiments to the sales-led motion as well as self-serve sign-ups, prioritising each experiment by pipeline and revenue impact.",
+            'Introduced impact/effort/complexity triage with parallel agency workstreams, [[doubling marketing content authoring velocity|b,g]].',
+          ],
+          google: [
+            'Led a team of 4 engineers plus [[agency partners|b,g]], and owned the strategy for [[paid performance, CRO and measurement|b,g]] across all digital sales channels. Presented roadmaps to Sydney leadership and secured budget through marketing and finance.',
             "Rebuilt Australia's desktop sign-up flow into the highest-converting of Intuit's international markets, with [[32% of sign-up starts completing|b,g,e]] the flow. Tracked [[SQLs in Salesforce|b,g]] to tie experiments to the sales-led motion as well as self-serve sign-ups, prioritising each experiment by pipeline and revenue impact.",
             'Introduced impact/effort/complexity triage with parallel agency workstreams, [[doubling marketing content authoring velocity|b,g]].',
           ],
@@ -344,7 +361,7 @@ export const ventures: Employer[] = [
     name: '[bwise-jake.github.io/cv/](https://bwise-jake.github.io/cv/)',
     repo: 'https://github.com/bwise-jake/cv',
     span: 'Started Sep 2026',
-    intro: 'Built this CV as a [[framework-free TypeScript/Vite|b,e]] app with per-company themes and an emphasis toggle that reorders it by role. [[Vitest tests and CI|e]] check every deploy, keeping all 42 PDFs at 2 pages, in reading order and passing [[WCAG AA contrast|e]].',
+    intro: 'Built this CV as a [[framework-free TypeScript/Vite|b,e]] app with per-company themes and an emphasis toggle that reorders it by role. [[Vitest tests and CI|e]] check every deploy, keeping all 45 PDFs at 2 pages, in reading order and passing [[WCAG AA contrast|e]].',
     introByTheme: {
       mitti: 'Built this open-source CV as a TypeScript/Vite app that tailors its theme and copy to each company.',
     },
@@ -368,7 +385,7 @@ export const skills: SkillGroup[] = [
   {
     id: 'growth',
     title: 'Analytics & experimentation',
-    titleByTheme: { mitti: 'Martech & experimentation', uber: 'Growth & experimentation' },
+    titleByTheme: { mitti: 'Martech & experimentation', uber: 'Growth & experimentation', google: 'Measurement & ad platforms' },
     skills: [
       'A/B Testing, Experiment Design & Analysis, Experimentation Infrastructure, CRO, UX Design & Wireframing, Holdout Testing, Multi-Armed Bandit Testing, Personalisation',
       'Analytics Instrumentation, Funnel Analytics, Behavioural Analytics, Session Replay, Event Tracking, Incrementality & LTV Measurement, Excel & Google Sheets',
@@ -380,8 +397,15 @@ export const skills: SkillGroup[] = [
         'Funnel Analytics, MQL & SQL Tracking, Analytics Instrumentation, Behavioural Analytics, Session Replay, Event Tracking, Incrementality & LTV Measurement, Excel & Google Sheets',
         'Salesforce, HubSpot, Segment, Braze, Lifecycle Automation, Trigger-Based Outreach, Abandoned-Cart Flows, SEO, Regional GTM Launches, Impact/Effort Prioritisation',
       ],
+      // "Google Ads & Analytics" is one keyword, so the per-focus `omit` below never drops it for Google.
+      google: [
+        'Digital Analytics, Paid Performance Measurement, Incrementality & LTV Measurement, Analytics Instrumentation, Funnel Analytics, Event Tracking, MQL & SQL Tracking, SQL, Excel & Google Sheets',
+        'A/B Testing, Experiment Design, Holdout Testing, Multi-Armed Bandit Testing, CRO, Personalisation, Test Design & Success Criteria',
+        'Google Ads & Analytics, Google Tag Manager & Search Console, Looker Reporting, Salesforce, Segment, Braze, SEO, Regional GTM Launches',
+      ],
     },
     titles: ['Experimentation', 'Measurement', 'Go-to-market'],
+    titlesByTheme: { google: ['Measurement', 'Experimentation', 'Platforms'] },
     logos: ['Optimizely', 'Google Analytics', 'Google Tag Manager', 'Looker', 'FullStory', 'Google Ads', 'Semrush', 'Ahrefs', 'Figma', 'Hotjar', 'Amplitude', 'Google Search Console'],
     logosLabel: 'Analytics and Experimentation platforms',
     omit: {
@@ -416,8 +440,8 @@ export const skills: SkillGroup[] = [
 
 /**
  * One company's tuned copy as the base for another's: every summary item, intro, bullet list and skills card the
- * target has no version of takes the source's. The Uber (Rider Growth) version starts from the reviewed Mitti growth
- * copy and only overrides what that role needs (headline, summary, Intuit intro, skills title), set inline above.
+ * target has no version of takes the source's. The Uber (Rider Growth) and Google (Tech Partner Lead) versions start from
+ * the reviewed Mitti growth copy and only override what each role needs, set inline above.
  */
 function inheritCopy(from: ThemeId, to: ThemeId) {
   const copy = <T>(map: Partial<Record<ThemeId, T>> | undefined) => {
@@ -438,6 +462,7 @@ function inheritCopy(from: ThemeId, to: ThemeId) {
   }
 }
 inheritCopy('mitti', 'uber');
+inheritCopy('mitti', 'google');
 
 /** Order of summary items and skill groups per focus. Balanced matches the original CV. */
 export const order: Record<Focus, { summary: SummaryItem['id'][]; skills: SkillGroup['id'][] }> = {

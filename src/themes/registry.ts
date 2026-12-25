@@ -62,6 +62,13 @@ export const themes: Theme[] = [
     note: 'Hanken Grotesk, finguide’s own typeface · Jake’s app',
   },
   {
+    id: 'google',
+    label: 'Google',
+    fonts: 'family=Google+Sans:wght@400..700',
+    families: ['Google Sans'],
+    note: 'Google Sans, Google’s own typeface',
+  },
+  {
     id: 'linear',
     label: 'Linear',
     fonts: 'family=Inter:wght@400..700&family=JetBrains+Mono:wght@400;500',

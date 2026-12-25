@@ -65,7 +65,7 @@ describe('cvMarkup', () => {
 
   it('carries the Mitti-tuned summary, intro and bullets beside the standard ones', () => {
     const html = cvMarkup('growth');
-    expect(html).toContain('<span data-theme-std="mitti uber">');
+    expect(html).toContain('<span data-theme-std="mitti uber google">');
     expect(html).toMatch(/<span data-theme-alt="mitti">Engineer \/ marketer who led web growth/);
     expect(html).toMatch(/<p class="employer-intro" data-theme-alt="mitti">Growth lead within Intuit's marketing organisation/);
     expect(html).toMatch(/<ul class="bullets" data-theme-alt="mitti">(?:(?!<\/ul>).)*Tracked <b class="kw" data-f="balanced growth">SQLs in Salesforce/s);
@@ -83,7 +83,20 @@ describe('cvMarkup', () => {
       expect(html).toContain('<b class="summary-label" data-theme-alt="mitti">Technology</b>');
       expect(html).toMatch(/<div class="skill-list" data-theme-alt="mitti">.*Salesforce, HubSpot, Segment/s);
       expect(html).toContain('<h3 data-theme-alt="mitti">Martech &amp; experimentation</h3>');
-      expect(html).toContain('<h3 data-theme-std="mitti uber">Analytics &amp; experimentation</h3>');
+      expect(html).toContain('<h3 data-theme-std="mitti uber google">Analytics &amp; experimentation</h3>');
+    }
+  });
+
+  it('carries the Google Tech Partner Lead copy, built on the Mitti copy, in every focus', () => {
+    for (const focus of ['balanced', 'growth', 'engineering'] as const) {
+      const html = cvMarkup(focus);
+      expect(html).toContain('data-theme-role="google">Marketing Technology &amp; Measurement Lead</span>');
+      expect(html).toContain('<b class="summary-label" data-theme-alt="google">Partnerships</b>');
+      expect(html).toContain('<h3 data-theme-alt="google">Measurement &amp; ad platforms</h3>');
+      // Named as single keywords, so no focus's `omit` list drops them.
+      expect(html).toContain('Google Ads &amp; Analytics, Google Tag Manager &amp; Search Console, Looker Reporting');
+      // Inherited from the Mitti version: the R.M.Williams lifecycle bullet.
+      expect(html).toMatch(/<ul class="bullets" data-theme-alt="google"><li>Built <b class="kw" data-f="balanced growth">marketing and lifecycle automation/);
     }
   });
 
@@ -149,7 +162,7 @@ describe('cvMarkup', () => {
     const html = cvMarkup('engineering');
     expect(html).toContain('<span class="tag">Open source</span>');
     expect(html).toContain('Started Sep 2026');
-    expect(html).toContain('keeping all 42 PDFs at 2 pages, in reading order');
+    expect(html).toContain('keeping all 45 PDFs at 2 pages, in reading order');
     expect(html).toContain('passing <b class="kw" data-f="engineering">WCAG AA contrast</b>');
     expect(html).not.toContain('7 company themes');
     expect(html).not.toContain('This CV as a');

@@ -5,6 +5,7 @@ import canva from '../assets/brands/canva.png';
 import defaultMark from '../assets/brands/default.svg';
 import everlab from '../assets/brands/everlab.png';
 import finguide from '../assets/brands/finguide.png';
+import google from '../assets/brands/google.svg';
 import linear from '../assets/brands/linear.png';
 import mitti from '../assets/brands/mitti.svg';
 import notion from '../assets/brands/notion.png';
@@ -33,4 +34,5 @@ export const themeLogos: Record<ThemeId, string> = {
   anthropic,
   mitti,
   finguide,
+  google,
 };

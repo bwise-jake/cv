@@ -315,6 +315,8 @@ section + section {
 :root[data-theme="mitti"] [data-theme-std~="mitti"] { display: none !important; }
 :root:not([data-theme="uber"]) [data-theme-alt="uber"],
 :root[data-theme="uber"] [data-theme-std~="uber"] { display: none !important; }
+:root:not([data-theme="google"]) [data-theme-alt="google"],
+:root[data-theme="google"] [data-theme-std~="google"] { display: none !important; }
 
 h2 {
   font-family: var(--display);
