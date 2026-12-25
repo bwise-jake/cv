@@ -89,8 +89,8 @@ export const person = {
  * local dev, never in the deployed site or the PDF.
  */
 export const metricNotes: Record<string, string> = {
-  '$5.5m+ in incremental LTV':
-    'Incremental subscriptions measured by A/B test or holdout (~10,600 paying subscriptions) × $520 lifetime value (monthly price × average retention).',
+  '$10m+ in growth':
+    'About 3,000 incremental subscriptions a year, measured by A/B test or holdout, over 5 years × US$470 lifetime value ≈ US$7m, or about A$10m.',
   '50m+ visitors p/a': 'Annual visitors across QuickBooks and Mailchimp web in APAC.',
   '60+ web component and content experiments':
     'Split and multi-armed bandit tests across key landing pages, scoped with FullStory and measured in Adobe Analytics to statistical significance, 2022–2026.',
@@ -115,20 +115,20 @@ export const metricNotes: Record<string, string> = {
 
 export const headlines: Record<Focus, Headline> = {
   balanced: {
-    kicker: '10+ yrs · Ex-Intuit · 60+ experiments · $5.5m+ incremental LTV',
+    kicker: '10+ yrs · Ex-Intuit · 60+ experiments · $10m+ in growth',
     role: 'Frontend Growth Engineer',
     roleByTheme: { anduril: 'Senior Software Engineering Manager', mitti: 'Growth Technology Leader', anthropic: 'Applied AI · Growth Engineer', uber: 'Growth Strategy & Experimentation Lead', google: 'Marketing Technology & Measurement Lead' },
-    kickerByTheme: { mitti: '10+ yrs in marketing technology · 60+ experiments · $5.5m+ incremental LTV', uber: '$5.5m+ incremental LTV · 60+ experiments · 9+ APAC markets', google: '10+ yrs · Ex-Intuit (SaaS) & agency · $5.5m+ incremental LTV' },
+    kickerByTheme: { mitti: '10+ yrs in marketing technology · 60+ experiments · $10m+ in growth', uber: '$10m+ in growth · 60+ experiments · 9+ APAC markets', google: '10+ yrs · Ex-Intuit (SaaS) & agency · $10m+ in growth' },
   },
   growth: {
-    kicker: '$5.5m+ incremental LTV · 60+ experiments · Ex-Intuit',
+    kicker: '$10m+ in growth · 60+ experiments · Ex-Intuit',
     role: 'Senior Growth Engineer',
     roleByTheme: { anduril: 'Senior Software Engineering Manager', mitti: 'Growth Technology Leader', anthropic: 'Applied AI · Growth Engineer', uber: 'Growth Strategy & Experimentation Lead', google: 'Marketing Technology & Measurement Lead' },
-    kickerByTheme: { mitti: '10+ yrs in marketing technology · 60+ experiments · $5.5m+ incremental LTV', uber: '$5.5m+ incremental LTV · 60+ experiments · 9+ APAC markets', google: '10+ yrs · Ex-Intuit (SaaS) & agency · $5.5m+ incremental LTV' },
+    kickerByTheme: { mitti: '10+ yrs in marketing technology · 60+ experiments · $10m+ in growth', uber: '$10m+ in growth · 60+ experiments · 9+ APAC markets', google: '10+ yrs · Ex-Intuit (SaaS) & agency · $10m+ in growth' },
   },
   engineering: {
     kicker: '10+ Years’ Experience · React & TypeScript · Design Systems',
-    kickerByTheme: { anduril: '10+ Years’ Experience · React & TypeScript · Systems Design', mitti: '10+ yrs in marketing technology · 60+ experiments · $5.5m+ incremental LTV', uber: '$5.5m+ incremental LTV · 60+ experiments · 9+ APAC markets', google: '10+ yrs · Ex-Intuit (SaaS) & agency · $5.5m+ incremental LTV' },
+    kickerByTheme: { anduril: '10+ Years’ Experience · React & TypeScript · Systems Design', mitti: '10+ yrs in marketing technology · 60+ experiments · $10m+ in growth', uber: '$10m+ in growth · 60+ experiments · 9+ APAC markets', google: '10+ yrs · Ex-Intuit (SaaS) & agency · $10m+ in growth' },
     role: 'Senior Frontend Engineer',
     roleByTheme: { atlassian: 'Senior Frontend Software Engineer', anduril: 'Senior Software Engineering Manager', mitti: 'Growth Technology Leader', anthropic: 'Applied AI · Growth Engineer', uber: 'Growth Strategy & Experimentation Lead', google: 'Marketing Technology & Measurement Lead' },
   },
@@ -138,14 +138,14 @@ export const summary: SummaryItem[] = [
   {
     id: 'growth',
     label: 'Growth',
-    text: 'Growth engineer who most recently led QuickBooks web across APAC for **Intuit** ([[50m+ visitors p/a|b,g]]), applying design thinking to [[60+ web component and content experiments|b,g]] across the key touchpoints ([[UX/UI|e]], [[component builds|e]], merchandising, [[page speed|e]] and technical SEO) that drove [[$5.5m+ in incremental LTV|b,g,e]].',
+    text: 'Growth engineer who most recently led QuickBooks web across APAC for **Intuit** ([[50m+ visitors p/a|b,g]]), applying design thinking to [[60+ web component and content experiments|b,g]] across the key touchpoints ([[UX/UI|e]], [[component builds|e]], merchandising, [[page speed|e]] and technical SEO) that drove [[$10m+ in growth|b,g,e]].',
     textByTheme: {
       mitti:
-        'Engineer / marketer who led web growth for QuickBooks and Mailchimp across APAC ([[50m+ visitors p/a|b,g]]). Owned the web funnel, CRO and roadmap, scoping and building [[60+ experiments|b,g]] across multiple channels, measured on sign-ups, SQLs, activation and SKU upsells, driving [[$5.5m+ in incremental LTV|b,g,e]].',
+        'Engineer / marketer who led web growth for QuickBooks and Mailchimp across APAC ([[50m+ visitors p/a|b,g]]). Owned the web funnel, CRO and roadmap, scoping and building [[60+ experiments|b,g]] across multiple channels, measured on sign-ups, SQLs, activation and SKU upsells, driving [[$10m+ in growth|b,g,e]].',
       uber:
-        'Growth lead who owned the web funnel, experimentation roadmap and regional launches for QuickBooks and Mailchimp across APAC ([[50m+ visitors p/a|b,g]]). Prioritised opportunities by impact and effort, then took them from hypothesis to rollout: [[60+ experiments|b,g]], measured on sign-ups, activation and SKU upsells, driving [[$5.5m+ in incremental LTV|b,g,e]].',
+        'Growth lead who owned the web funnel, experimentation roadmap and regional launches for QuickBooks and Mailchimp across APAC ([[50m+ visitors p/a|b,g]]). Prioritised opportunities by impact and effort, then took them from hypothesis to rollout: [[60+ experiments|b,g]], measured on sign-ups, activation and SKU upsells, driving [[$10m+ in growth|b,g,e]].',
       google:
-        'Led web growth for QuickBooks and Mailchimp across APAC ([[50m+ visitors p/a|b,g]]), owning the web funnel, CRO and [[digital measurement|b,g]]. Proved what worked through testing and scaled winners to [[9+ countries|b,g]]: [[60+ experiments|b,g]], driving [[$5.5m+ in incremental LTV|b,g,e]].',
+        'Led web growth for QuickBooks and Mailchimp across APAC ([[50m+ visitors p/a|b,g]]), owning the web funnel, CRO and [[digital measurement|b,g]]. Proved what worked through testing and scaled winners to [[9+ countries|b,g]]: [[60+ experiments|b,g]], driving [[$10m+ in growth|b,g,e]].',
     },
     labelByTheme: { google: 'Measurement' },
   },

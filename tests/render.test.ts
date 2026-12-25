@@ -104,7 +104,7 @@ describe('cvMarkup', () => {
     for (const focus of ['balanced', 'growth', 'engineering'] as const) {
       const html = cvMarkup(focus);
       expect(html).toContain('data-theme-role="uber">Growth Strategy &amp; Experimentation Lead</span>');
-      expect(html).toContain('data-theme-kicker="uber">$5.5m+ incremental LTV · 60+ experiments · 9+ APAC markets</span>');
+      expect(html).toContain('data-theme-kicker="uber">$10m+ in growth · 60+ experiments · 9+ APAC markets</span>');
       expect(html).toMatch(/<span data-theme-alt="uber">Growth lead who owned the web funnel, experimentation roadmap and regional launches/);
       expect(html).toContain('<b class="summary-label" data-theme-alt="uber">Hands-on</b>');
       expect(html).toContain('<h3 data-theme-alt="uber">Growth &amp; experimentation</h3>');

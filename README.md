@@ -3,7 +3,7 @@
 A two-page A4 CV that restyles itself for the company reading it.
 
 - **Company themes**: Default, Anduril, Anthropic, Atlassian, Canva, Everlab, finguide (Jake's own app), Google, Linear, Mitti, Notion, Relevance AI, Remitly, Stripe and Uber. Colours were
-  sampled from each company's live site (Google's are its standard brand and Material colours); proprietary typefaces are swapped for the closest open
+  sampled from each company's live site; proprietary typefaces are swapped for the closest open
   font (see the header of `src/styles/themes.css`).
 - **Focus modes**: Engineering (the default), Growth, Balanced. Each changes which phrases are bold, the order
   of the Summary and Skills sections, and the headline role/kicker.

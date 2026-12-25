@@ -431,34 +431,36 @@
 }
 
 /* ---------- Google ---------- */
-/* Google's brand blue, red, yellow and green on white, with Material's neutrals and its darker blue for text. */
+/* Values sampled from google.com/about/careers: white, its greys and hairline, the #1a73e8 of its buttons for fills
+   and its darker #1967d2 for small text (clears AA on the pale blue too). */
 :root[data-theme="google"] {
   --paper: #ffffff;
-  --canvas: #f0f4f9;
-  --ink: #1f1f1f;
-  --ink-soft: #303134;
+  --canvas: #f8f9fa;
+  --ink: #202124;
+  --ink-soft: #3c4043;
   --ink-faint: #5f6368;
   --line: #dadce0;
-  --accent: #0b57d0;
+  --accent: #1967d2;
   --accent-wash: #e8f0fe;
-  --tag: #444746;
-  --link: #0b57d0;
+  --tag: #3c4043;
+  --link: #1967d2;
 
-  /* A light header over the four-colour bar (components below). */
-  --header-bg: #f8fafd;
+  /* A white header like the site's top bar, over the four-colour bar (components below). */
+  --header-bg: #ffffff;
   --header-noise-opacity: 0;
-  --paper-on-ink: #1f1f1f;
-  --muted-on-ink: #444746;
-  --line-on-ink: #c4c7c5;
-  --accent-on-ink: #0b57d0;
-  --cta-bg: #0b57d0;
+  --paper-on-ink: #202124;
+  --muted-on-ink: #5f6368;
+  --line-on-ink: #dadce0;
+  --accent-on-ink: #1a73e8;
+  --cta-bg: #1a73e8;
   --cta-fg: #ffffff;
 
+  /* As on a job posting: Google Sans headings over Roboto text. */
   --display: 'Google Sans', Roboto, 'Helvetica Neue', Arial, system-ui, sans-serif;
-  --sans: 'Google Sans', Roboto, 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --sans: Roboto, 'Helvetica Neue', Arial, system-ui, sans-serif;
   --mono: var(--sans);
-  --name-weight: 500;
-  --name-tracking: -0.01em;
+  --name-weight: 400;
+  --name-tracking: 0;
   --heading-weight: 500;
   --strong-weight: 700;
   --radius-avatar: 999px;
@@ -1038,13 +1040,14 @@
   .skill-group[data-skill="ai"] h3 { background: #ffffff; color: #000000; }
 }
 
-/* Google: Material components. The header ends in a bar of the four brand colours (an SVG, so it stays vector and
-   flat in the PDF); metadata is sentence-case Google Sans; industry tags are outlined chips; the skills cards are
-   tinted surfaces with rounded corners, each titled with a pill in the matching colour. */
+/* Google: the careers site's components. The summary is its pale blue notice box; industry tags are its grey chips;
+   the skills cards are its job cards (white, hairline, 8px corners), titled with the pale blue pill behind the
+   selected item in its side navigation. The header ends in a bar of the four logo colours (an SVG, so it stays
+   vector and flat in the PDF): the one element here that the careers site does not use. */
 :root[data-theme="google"] {
   header.identity {
     background:
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 1' preserveAspectRatio='none'%3E%3Cpath fill='%234285f4' d='M0 0h1v1H0z'/%3E%3Cpath fill='%23ea4335' d='M1 0h1v1H1z'/%3E%3Cpath fill='%23fbbc05' d='M2 0h1v1H2z'/%3E%3Cpath fill='%2334a853' d='M3 0h1v1H3z'/%3E%3C/svg%3E") bottom / 100% 4px no-repeat,
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 1' preserveAspectRatio='none'%3E%3Cpath fill='%234285f4' d='M0 0h1v1H0z'/%3E%3Cpath fill='%23ea4335' d='M1 0h1v1H1z'/%3E%3Cpath fill='%23fbbc05' d='M2 0h1v1H2z'/%3E%3Cpath fill='%2334a853' d='M3 0h1v1H3z'/%3E%3C/svg%3E") bottom / 100% 3px no-repeat,
       var(--header-bg);
   }
   .kicker,
@@ -1055,7 +1058,7 @@
     text-transform: none;
     letter-spacing: 0;
   }
-  .kicker { color: #0b57d0; font-size: 11px; font-weight: 500; }
+  .kicker { color: #1967d2; font-family: var(--display); font-size: 11px; font-weight: 500; }
   .job-meta,
   .employer-span { font-size: 10px; }
 
@@ -1069,34 +1072,40 @@
     display: inline-block;
     margin-right: 2px;
     padding: 0 7px;
-    border: 1px solid #c4c7c5;
     border-radius: 8px;
-    color: #444746;
+    background: #e8eaed;
+    color: #3c4043;
     font-size: 9.5px;
     font-weight: 500;
     text-transform: none;
     letter-spacing: 0;
-    line-height: 16px;
+    line-height: 17px;
     white-space: nowrap;
   }
   .tag + .tag::before { content: none; }
   .employer-tags { line-height: 1.9; }
 
-  --radius-card: 16px;
+  ul.summary-list {
+    padding: 10px 12px;
+    border-radius: 4px;
+    background: #e8f0fe;
+  }
+  ul.summary-list li:last-child { margin-bottom: 0; }
+  ul.summary-list .summary-label,
+  .summary-icon { color: #1967d2; }
+
+  --radius-card: 8px;
+  --skill-card: #ffffff;
+  .skill-group { border: 1px solid #dadce0; }
   .skill-group h3 {
     display: inline-block;
     padding: 2px 9px;
     border-radius: 999px;
+    background: #e8f0fe;
+    color: #1967d2;
     font-size: 10px;
     font-weight: 500;
     text-transform: none;
     letter-spacing: 0;
   }
-  /* By group, not position, since the focus reorders them. */
-  .skill-group[data-skill="frontend"] { --skill-card: #e8f0fe; }
-  .skill-group[data-skill="growth"] { --skill-card: #e6f4ea; }
-  .skill-group[data-skill="ai"] { --skill-card: #fef7e0; }
-  .skill-group[data-skill="frontend"] h3 { background: #0b57d0; color: #ffffff; }
-  .skill-group[data-skill="growth"] h3 { background: #137333; color: #ffffff; }
-  .skill-group[data-skill="ai"] h3 { background: #fbbc05; color: #1f1f1f; }
 }

@@ -110,7 +110,7 @@ the two-page layout hold everywhere.
 | Anthropic | Poppins + Lora + DM Mono (for Anthropic Sans, Serif and Mono) | clay #C6613F (brand #D97757) on ivory #FAF9F5, slate #141413 | light warm panel #F0EEE6, slate type, grey mono kicker, clay role dash |
 | Mitti | Funnel Display + Geist (both open), no mono | indigo #4A42C8 on warm near-black #1C1714; yellow #FFC800, cyan #5ECEFA | flat near-black #1C1714 with the logo's indigo → cyan → yellow swoosh along its foot, yellow kicker and role dash |
 | Uber | Figtree (for Uber Move and Uber Move Text), no mono | black #000 on white; Uber Eats green #06C167 as fills only | black card with 22px corners inset on the white page, white type, white bold kicker, green role dash |
-| Google | Google Sans (Google's own, open), no mono | blue #0B57D0 on white; brand blue, red, yellow and green as the header bar | light #F8FAFD over a four-colour bar, dark type, blue kicker and role dash |
+| Google | Google Sans + Roboto (the careers site's own), no mono | blue #1967D2 text and #1A73E8 fills on white, greys sampled from google.com/about/careers | white with a four-colour bar, dark type, blue kicker and role dash |
 | finguide | Hanken Grotesk (finguide's own, open) | lime #C0F43E on Ink | dark page (#1C1C1C card on #080808), Ink header band, lime role dash and labels |
 
 The controls (`src/render/controls.ts`) are typeset as a CV section headed **Version** in the
@@ -145,6 +145,6 @@ real text, so PDFs and ATS parsing are unaffected):
 | Anthropic | Its secondary buttons: #F5F4ED fill, #D1CFC5 hairline, 8px corners | Serif prose under sans headings and mono metadata, as on the site; skills cards on its pastel tiles (oat #E3DACC, cactus #BCD1CA, heather #CBCADB) titled with slate chips |
 | Mitti | Outlined 6px boxes, like its secondary buttons | 18px rounded-square photo; Funnel Display name and headings; metadata as the site's uppercase Geist labels tracked 0.1em; skills cards on its light grey #F2F1F1 with 16px corners, sub-headings as chips by group: indigo, yellow, cyan |
 | Uber | Light grey pills (#F3F3F3), sentence case | Circular photo; sentence-case metadata; skills cards on its light grey #F3F3F3 with 18px corners, titled with pills: black, Eats green, outlined white |
-| Google | Outlined chips, 8px corners | Circular photo; sentence-case metadata; skills cards on blue, green and yellow tints with 16px corners, titled with matching pills |
+| Google | Grey chips (#E8EAED), 8px corners | Circular photo; sentence-case metadata; summary in a pale blue notice box; white skills cards with hairline borders and 8px corners, titled with pale blue pills |
 | finguide | Neutral pill badges (#2E2E2E, hairline border) | Rounded-square photo (16px); lime role dash and summary labels; skills cards on the raised neutral (#262626) with lime-wash title chips |
 | Default, Stripe, Relevance AI | Interpunct-separated mono text | |

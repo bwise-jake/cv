@@ -64,9 +64,9 @@ export const themes: Theme[] = [
   {
     id: 'google',
     label: 'Google',
-    fonts: 'family=Google+Sans:wght@400..700',
-    families: ['Google Sans'],
-    note: 'Google Sans, Google’s own typeface',
+    fonts: 'family=Google+Sans:wght@400..700&family=Roboto:wght@400..700',
+    families: ['Google Sans', 'Roboto'],
+    note: 'Google Sans + Roboto, the Google Careers typefaces',
   },
   {
     id: 'linear',
