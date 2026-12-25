@@ -160,7 +160,7 @@ export const summary: SummaryItem[] = [
       uber:
         'Configures and ships the work directly: experiments, [[analytics instrumentation|b,g]], lifecycle automation and the web front end. Uses AI daily, building [[AI-powered workflows|b,g]] that speed up analysis and delivery, gated by automated tests and human review.',
       google:
-        'Hands-on with the tech behind a solution: [[analytics instrumentation and event tracking|b,g]], CDP-based personalisation, GraphQL and REST APIs, SQL and [[React|e]]. Uses AI daily, building [[AI-powered workflows|b,g]] gated by automated tests and human review.',
+        'Hands-on with the tech behind a solution: [[analytics instrumentation and event tracking|b,g]], CDP-based personalisation, GraphQL and REST APIs, SQL, [[Google Cloud|b,g]] and [[React|e]]. Uses AI daily, building [[AI-powered workflows|b,g]] gated by automated tests and human review.',
     },
   },
   {
@@ -401,7 +401,7 @@ export const skills: SkillGroup[] = [
       google: [
         'Digital Analytics, Paid Performance Measurement, Incrementality & LTV Measurement, Analytics Instrumentation, Funnel Analytics, Event Tracking, MQL & SQL Tracking, SQL, Excel & Google Sheets',
         'A/B Testing, Experiment Design, Holdout Testing, Multi-Armed Bandit Testing, CRO, Personalisation, Test Design & Success Criteria',
-        'Google Ads & Analytics, Google Tag Manager & Search Console, Looker Reporting, Salesforce, Segment, Braze, SEO, Regional GTM Launches',
+        'Google Cloud, Google Ads & Analytics, Google Tag Manager & Search Console, Looker Reporting, Salesforce, Segment, Braze, SEO, Regional GTM Launches',
       ],
     },
     titles: ['Experimentation', 'Measurement', 'Go-to-market'],

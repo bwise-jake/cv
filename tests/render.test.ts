@@ -94,7 +94,7 @@ describe('cvMarkup', () => {
       expect(html).toContain('<b class="summary-label" data-theme-alt="google">Partnerships</b>');
       expect(html).toContain('<h3 data-theme-alt="google">Measurement &amp; ad platforms</h3>');
       // Named as single keywords, so no focus's `omit` list drops them.
-      expect(html).toContain('Google Ads &amp; Analytics, Google Tag Manager &amp; Search Console, Looker Reporting');
+      expect(html).toContain('Google Cloud, Google Ads &amp; Analytics, Google Tag Manager &amp; Search Console, Looker Reporting');
       // Inherited from the Mitti version: the R.M.Williams lifecycle bullet.
       expect(html).toMatch(/<ul class="bullets" data-theme-alt="google"><li>Built <b class="kw" data-f="balanced growth">marketing and lifecycle automation/);
     }
